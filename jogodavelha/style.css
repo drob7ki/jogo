@@ -1,0 +1,37 @@
+.container{
+    display: flex; /*ativa o flexbox para organizar os elementos filhos em linha*/
+    flex-wrap: wrap; /* faz os itens quebrarem para a proxima linha quando nao couberem na tela*/
+    justify-content: space-between; /*distribui os itens e deixa espaço igual entre eles*/
+    justify-content: center;
+}
+.letra{
+    width: 20%; /*cada foto ocupa ate 30% largura do container (div pai)*/
+    background-color: #fff;
+    border: 4px solid #ddd;
+    padding: 30px; /*espacamento interno para afastar o conteudo da borda*/
+    margin-bottom: 0px; /*espacamento de baixo de cada polaroid para separar os itens*/
+    display: flex; /*torna o produto tambem em um container flexbox*/
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+h1{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.letra h2{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.letra p{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
